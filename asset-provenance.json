@@ -1,0 +1,165 @@
+{
+  "2k_sun.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_sun.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "ff0f076ba65e03b5ab518451bc96699325be38e3ccbdd5869ee1c00f3a0c8816",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_mercury.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "5a5c80607f643496bac9a631e71957def35ed788895f18b678ac849c2b38e48a",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_venus_atmosphere.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "225012ad4911730605c4e189ca2a3bf674fce50cc48aab4102b936b47d6991ac",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_earth_daymap.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_mars.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_mars.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "2d187f3e77a98eaa8cea5f4cc722f633c122ef170b9e94ace6b5fb6cbc3f8e01",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_jupiter.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "b0f04d005350252636b0e3396fc592548cbd9e9126b269d32d5c6abd4b0e4f2b",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_saturn.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_uranus.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_neptune.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_moon.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_moon.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_earth_clouds.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_earth_nightmap.jpg": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_earth_nightmap.jpg",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 1024,
+    "sha256": "c16fd1bc096ab91a5c5265c6ff9847c43f489f2e2ee790ccdbcbd03251cf3a5a",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "2k_saturn_ring_alpha.png": {
+    "source": "https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+    "creator": "Solar System Scope",
+    "credit_url": "https://www.solarsystemscope.com/textures/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 2048,
+    "height": 125,
+    "sha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334",
+    "changes": "Original file, overview atlas resized at runtime. Close-up retains 2K. Downloaded from observed official source link through Chrome."
+  },
+  "orion-nebula.jpg": {
+    "source": "https://cdn.esahubble.org/archives/images/publicationjpg/heic0601a.jpg",
+    "credit_url": "https://esahubble.org/images/heic0601a/",
+    "creator": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "rights_url": "https://esahubble.org/copyright/",
+    "width": 4000,
+    "height": 4000,
+    "sha256": "db35758ed21509a16974d0ad36383ee0dd515c88c806f83fd1a4ad5ad5ae1477",
+    "changes": "Original publication JPEG. Discovery thumbnail is cropped by SwiftUI; detail shows the full image."
+  },
+  "zodiac-figures.png": {
+    "creator": "Generated for StarVoyage with OpenAI image generation",
+    "source": "Original generated asset, inspired by user-provided visual direction",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f016a05b307b5430f6507f758d63b6fa28da56e70f14376089ca38bf99bbc07b",
+    "changes": "Original transparent 4 by 3 atlas. Cells cropped at runtime, displayed at 0.62 opacity. Accurate star data is drawn separately."
+  }
+}
